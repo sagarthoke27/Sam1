@@ -1,2 +1,2 @@
 # Sam1
-demo repository
+demo repository.
